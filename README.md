@@ -8,4 +8,6 @@ In 2021, I taught English in Vietnam during the pandemic, and since 2023, I’ve
 
 🔧 I build tools, mentor rookies, and architect editorial ecosystems at [IT-INDIA.org](https://www.it-india.org)
 
-🌍 Digital nomad. Open-source advocate. Always learning.
+Open-source advocate. Always learning.
+
+🏫 Teacher | 🌐 ISP Founder | 📦 Exporter | 🛠️ Toolmaker | 🧠 Mentor | 🌍 Digital nomad. 🌍
